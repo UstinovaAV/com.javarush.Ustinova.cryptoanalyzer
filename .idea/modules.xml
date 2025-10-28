@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/MyEncription.iml" filepath="$PROJECT_DIR$/MyEncription.iml" />
+      <module fileurl="file://$PROJECT_DIR$/com.javarush.Ustinova.cryptoanalyzer.iml" filepath="$PROJECT_DIR$/com.javarush.Ustinova.cryptoanalyzer.iml" />
     </modules>
   </component>
 </project>
